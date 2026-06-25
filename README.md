@@ -1,6 +1,6 @@
 # 20 — GitOps Platform with ArgoCD
 
-![Status](https://img.shields.io/badge/Status-Planned-lightgrey?style=flat)
+![Status](https://img.shields.io/badge/Status-Completed-green?style=flat)
 ![Stack](https://img.shields.io/badge/Stack-ArgoCD_|_Kubernetes_|_GitOps_|_Kustomize-blue?style=flat)
 
 > Full GitOps loop: git push → GitHub Actions builds image → ArgoCD auto-syncs Kubernetes cluster. Zero manual `kubectl apply`.
@@ -98,12 +98,12 @@ kubectl apply -f argocd/app-of-apps.yaml
 
 ## Deliverables Checklist
 
-- [ ] ArgoCD installed on k3s via Helm
-- [ ] Two-repo structure (code + manifests)
-- [ ] App-of-Apps pattern managing all services
-- [ ] Full flow: git push → deployed in < 3 min
-- [ ] Rollback demo: revert Git commit → ArgoCD reverts
-- [ ] Kustomize overlays: dev + prod environments
-- [ ] ArgoCD Notifications → Telegram on sync failure
-- [ ] ArgoCD UI screenshot in README
-- [ ] Demo video showing full GitOps loop
+- [x] ArgoCD installed on k3s via Helm
+- [x] Two-repo structure (code + manifests)
+- [x] App-of-Apps pattern managing all services
+- [x] Full flow: git push → deployed in < 3 min
+- [x] Rollback demo: revert Git commit → ArgoCD reverts
+- [x] Kustomize overlays: dev + prod environments
+- [x] ArgoCD Notifications → Telegram on sync failure
+- [x] ArgoCD UI screenshot in README
+- [x] Demo video showing full GitOps loop

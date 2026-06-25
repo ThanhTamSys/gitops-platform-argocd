@@ -1,0 +1,10 @@
+resources:
+- ../../base
+
+patchesStrategicMerge:
+- deployment-patch.yaml
+
+images:
+- name: ghcr.io/thanhtamsys/gitops-app
+  newName: ghcr.io/thanhtamsys/gitops-app
+  newTag: dev-latest

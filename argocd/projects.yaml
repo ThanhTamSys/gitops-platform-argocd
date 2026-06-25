@@ -1,0 +1,17 @@
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: flask-app-project
+  namespace: argocd
+spec:
+  description: "Deployment pipeline project for Flask services"
+  sourceRepos:
+  - "https://github.com/TamNguyenmeomeo/20_gitops_manifests.git"
+  destinations:
+  - namespace: gitops-prod
+    server: https://kubernetes.default.svc
+  - namespace: gitops-dev
+    server: https://kubernetes.default.svc
+  clusterResourceWhitelist:
+  - group: ""
+    kind: Namespace
