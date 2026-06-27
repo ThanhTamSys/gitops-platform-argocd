@@ -1,0 +1,10 @@
+resources:
+- ../../base
+
+patchesStrategicMerge:
+- deployment-patch.yaml
+
+images:
+- name: ghcr.io/thanhtamsys/gitops-app
+  newName: ghcr.io/thanhtamsys/gitops-app
+  newTag: a8a4520 # Updated dynamically by GitOps CI/CD pipeline
